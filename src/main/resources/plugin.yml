@@ -1,0 +1,38 @@
+name: AcarSmp
+version: 1.0.0
+main: com.acarsmp.plugin.AcarSmpPlugin
+api-version: "26.4"
+description: Donut SMP tarzı tamamen Diyalog Menülü Hardcore SMP eklentisi
+commands:
+  menu:
+    description: AcarSmp Ana Diyalog Menüsünü açar
+    aliases: [ayarlar, acarsmp, smp]
+  ayarlar:
+    description: Oyuncu ayarları diyalog menüsü
+  shop:
+    description: Market diyalog menüsü
+    aliases: [market]
+  sell:
+    description: Eşya satış diyalog menüsü
+    aliases: [sat]
+  stats:
+    description: İstatistikler diyalog menüsü
+    aliases: [istatistik]
+  home:
+    description: Evler diyalog menüsü
+    aliases: [ev]
+  sethome:
+    description: Ev kaydetme diyalog menüsü
+  tpa:
+    description: TPA gönderme diyalog menüsü
+  tpaccept:
+    description: Gelen TPA isteğini kabul eder
+  rtp:
+    description: Rastgele ışınlanma diyalog menüsü
+  bounty:
+    description: Ödül avı diyalog menüsü
+  pay:
+    description: Para gönderme diyalog menüsü
+  bal:
+    description: Bakiye gösterir
+    aliases: [para]
